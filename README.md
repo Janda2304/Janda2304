@@ -1,6 +1,6 @@
 <h1 align="center"> :wave: hi i'm Ondrej </h1>
 
-- ### 🖥️Computer Science student
+- ### 🖥️Game design student
 - ### 🎮indie game developer
   <br>
 <div>
